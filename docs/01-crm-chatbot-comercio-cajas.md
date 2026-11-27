@@ -66,7 +66,7 @@ Entre las reglas y necesidades identificadas se encuentran:
 
 - **Atención minorista:** facilitar el acceso automatizado a la información de productos y precios.
 - **Atención mayorista:** derivar la consulta a un vendedor, ya que los precios pueden variar según el volumen y requieren negociación.
-- **Condición mayorista:** contemplar un monto mínimo de compra de $400.000 y que el comprador sea revendedor.
+- **Condición mayorista:** contemplar un monto mínimo de compra y requisitos de reventa definidos por el negocio.
 - **Consultas frecuentes:** prever información sobre envíos, medios de pago, facturación, catálogos y listas de precios.
 - **Tono de comunicación:** utilizar un lenguaje cercano y permitir el uso de emojis.
 - **Contenido multimedia:** contemplar el envío de catálogos, imágenes de productos y fotografías del local.
