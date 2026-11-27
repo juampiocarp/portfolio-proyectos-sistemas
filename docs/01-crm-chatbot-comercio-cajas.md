@@ -63,7 +63,11 @@ Participación directa en el relevamiento de necesidades, la configuración del 
 
 ## Evidencias
 
-Se incorporarán capturas de pantalla del flujo y de la configuración, revisadas para evitar la exposición de datos personales, conversaciones privadas, números telefónicos, credenciales e información comercial reservada.
+Se adjunta un archivo con tres capturas revisadas del proyecto: la configuración del chatbot en Whaticket, el menú de categorías enviado por WhatsApp y una respuesta automatizada con imagen de producto y acceso al catálogo.
+
+- [Ver o descargar el ZIP con las capturas](../evidencias/casa-triulzi/capturas_linkedin_para_publicar.zip).
+
+En la revisión no se observaron números telefónicos legibles, enlaces de catálogo expuestos ni conversaciones privadas de clientes. La conexión de WhatsApp y el enlace al catálogo aparecen ocultos en las capturas. Las imágenes documentan ejemplos del flujo y no deben interpretarse como una demostración exhaustiva de todas sus funcionalidades.
 
 ## Alcance y aclaraciones
 
