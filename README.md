@@ -18,9 +18,9 @@ Relevamiento, diseño funcional y configuración de un sistema de atención digi
 
 Definición de la estructura y el contenido, dirección del diseño con asistencia de Claude, trabajo conjunto con Marketing para respetar el branding y publicación del sitio mediante Hostinger.
 
-- **Objetivo:** presentar los servicios de la agencia, mostrar clientes, reseñas, equipo y metodología de trabajo, y facilitar el contacto de potenciales clientes.
-- **Funcionalidades:** formulario que prepara un mensaje de WhatsApp, acceso directo por botón flotante, enlaces de correo e Instagram.
-- **Herramientas y plataforma:** Claude como asistencia para la generación de código y Hostinger para alojamiento y publicación.
+- **Objetivo:** presentar servicios y planes, clientes y testimonios, metodología de trabajo y equipo, además de facilitar el contacto.
+- **Tecnologías verificadas:** HTML, CSS y JavaScript nativos; Google Fonts (Montserrat y Space Mono).
+- **Funcionalidades comprobadas en el código:** enlaces de WhatsApp con mensaje precargado, copia de la dirección de correo al portapapeles y enlaces a redes sociales.
 - [Ver documentación completa del proyecto](docs/02-landing-page-meridian.md)
 - [Visitar la landing publicada](https://meridianagenciacreativa.com/)
 
@@ -32,4 +32,4 @@ El contenido distingue las tareas realizadas de las herramientas utilizadas y ev
 
 ## Estado
 
-Portfolio en construcción. Los casos de Casa Triulzi y Meridian cuentan con documentación inicial. Se incorporarán y revisarán evidencias visuales y nuevos proyectos a medida que estén disponibles.
+Portfolio en construcción. Los casos de Casa Triulzi y Meridian cuentan con documentación y evidencias iniciales. Se incorporarán nuevos proyectos a medida que estén documentados y revisados.
