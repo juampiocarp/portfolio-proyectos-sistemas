@@ -43,7 +43,7 @@ A partir de las respuestas se identificaron estas necesidades y reglas de negoci
 - **Atención mayorista:** orientar la consulta y derivarla a un vendedor, ya que los precios pueden variar según el volumen y requieren negociación.
 - **Criterio comercial:** contemplar un monto mínimo de compra y la condición de que el comprador sea revendedor para el canal mayorista.
 - **Consultas frecuentes:** prever información sobre envíos, medios de pago, facturación, catálogos y listas de precios.
-- **Derivación:** permitir que la persona continúe con un integrante del equipo cuando necesite atención personalizada.
+- **Derivación:** permitir que la persona continúe con atención humana a cargo de Laura y Agustina cuando necesite una respuesta personalizada.
 
 ### Consideraciones surgidas del relevamiento
 
@@ -51,11 +51,15 @@ El comercio no contaba con una planilla consolidada de precios diferenciados par
 
 Una de las preguntas del relevamiento, referida a la disponibilidad de un archivo de precios para compartir con clientes, no recibió respuesta. Por lo tanto, no se considera un requisito confirmado ni se afirma que se haya implementado una integración con ese tipo de archivo.
 
-El comercio autorizó que se lo mencione como cliente del proyecto. Se omiten importes específicos, nombres del personal, teléfonos, conversaciones privadas, credenciales y otros datos internos.
+El comercio autorizó que se lo mencione como cliente del proyecto. Las responsables de la atención identificadas durante el relevamiento son Laura y Agustina. Se omiten teléfonos, conversaciones privadas, credenciales e información comercial interna que no resulta necesaria para explicar la solución.
+
+## Atención y derivación
+
+Según el relevamiento, la atención de las consultas derivadas del chatbot estaba a cargo de Laura y Agustina. La automatización buscó ordenar el primer contacto y facilitar el paso a una conversación con ellas cuando la consulta requería intervención humana.
 
 ## Participación
 
-Participación directa en la configuración del CRM y del chatbot, la organización de las opciones de atención y el armado del flujo conversacional.
+Participación directa en el relevamiento de necesidades, la configuración del CRM y del chatbot, la organización de las opciones de atención y el armado del flujo conversacional.
 
 ## Evidencias
 
