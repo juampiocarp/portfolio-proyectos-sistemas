@@ -14,6 +14,16 @@ Relevamiento, diseño funcional y configuración de un sistema de atención digi
 - [Ver documentación completa del proyecto](docs/01-crm-chatbot-comercio-cajas.md)
 - [Ver evidencias visuales](evidencias/casa-triulzi/)
 
+### 2. Landing page para Meridian Agencia Creativa
+
+Definición de la estructura y el contenido, dirección del diseño con asistencia de Claude, trabajo conjunto con Marketing para respetar el branding y publicación del sitio mediante Hostinger.
+
+- **Objetivo:** presentar los servicios de la agencia, mostrar clientes, reseñas, equipo y metodología de trabajo, y facilitar el contacto de potenciales clientes.
+- **Funcionalidades:** formulario que prepara un mensaje de WhatsApp, acceso directo por botón flotante, enlaces de correo e Instagram.
+- **Herramientas y plataforma:** Claude como asistencia para la generación de código y Hostinger para alojamiento y publicación.
+- [Ver documentación completa del proyecto](docs/02-landing-page-meridian.md)
+- [Visitar la landing publicada](https://meridianagenciacreativa.com/)
+
 ## Criterios de publicación
 
 Los proyectos se publican con autorización cuando corresponde. No se publican datos de contacto, conversaciones privadas, credenciales ni información operativa confidencial.
@@ -22,4 +32,4 @@ El contenido distingue las tareas realizadas de las herramientas utilizadas y ev
 
 ## Estado
 
-Portfolio en construcción. El caso de Casa Triulzi ya cuenta con documentación y evidencias visuales. Se incorporarán nuevos proyectos a medida que estén documentados y revisados.
+Portfolio en construcción. Los casos de Casa Triulzi y Meridian cuentan con documentación inicial. Se incorporarán y revisarán evidencias visuales y nuevos proyectos a medida que estén disponibles.
