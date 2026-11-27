@@ -11,10 +11,10 @@ Diseño y desarrollo de la landing page institucional y comercial de **Meridian 
 Contar con un canal digital que permita:
 
 - Presentar los servicios de la agencia, tanto mediante propuestas estandarizadas como planes personalizados.
-- Mostrar clientes que trabajan o trabajaron con la agencia y compartir sus reseñas.
+- Mostrar clientes que trabajan o trabajaron con la agencia y compartir reseñas y testimonios.
 - Explicar cómo trabaja la agencia, sus etapas y procesos.
 - Dar visibilidad a los integrantes de las distintas áreas y a las responsabilidades de cada uno.
-- Facilitar que una persona interesada consulte y se ponga en contacto con el equipo comercial.
+- Facilitar que potenciales clientes contacten a la agencia.
 
 ## Funcionalidades y secciones
 
@@ -32,14 +32,14 @@ Presentación de las etapas del proceso de trabajo de la agencia, junto con los 
 
 ### Canales de contacto y llamados a la acción
 
-La landing incorpora distintos caminos para iniciar una conversación con la agencia:
+La versión del sitio revisada incorpora distintos caminos para iniciar una conversación con la agencia:
 
-- **Formulario de contacto:** la persona completa sus datos y, al enviarlo, estos se incorporan a un mensaje que se prepara para continuar la consulta por WhatsApp.
-- **Botón flotante de WhatsApp:** acceso directo al canal de atención.
-- **Correo electrónico:** enlaces que permiten iniciar un email dirigido a la agencia.
-- **Instagram:** acceso al perfil de Meridian para consultar sus publicaciones y el feed desde el dispositivo utilizado.
+- **WhatsApp:** enlaces de llamado a la acción que se completan mediante JavaScript con un mensaje precargado y dirigen al canal de atención.
+- **Correo electrónico:** se muestra la dirección de contacto y un botón que permite copiarla al portapapeles.
+- **Instagram y LinkedIn:** enlaces a los perfiles de la agencia.
+- **Navegación interna:** enlaces que desplazan a distintas secciones de la misma página.
 
-Tanto el formulario como el botón flotante conducen a WhatsApp. El formulario prepara el mensaje con los datos ingresados para facilitar el primer contacto; no se documenta como un envío a una base de datos o como una integración con un CRM.
+**Nota sobre el formulario:** al revisar el ZIP exportado para Hostinger no se encontraron etiquetas `<form>`, campos `<input>`, `<textarea>` ni controles de envío. Tampoco aparecen enlaces `mailto:`. Por lo tanto, esta copia del código no permite confirmar un formulario que envíe datos a WhatsApp ni un enlace de correo que abra directamente un email. La funcionalidad comprobable en el material analizado es la preparación de mensajes para los enlaces de WhatsApp y la copia de la dirección de correo. Si existió otra versión con formulario, se deberá revisar ese archivo antes de documentarla como parte de esta implementación.
 
 ## Diseño y coherencia de marca
 
@@ -60,13 +60,29 @@ La construcción se realizó con asistencia de **Claude** para la generación de
 
 La documentación distingue el uso de IA para generar el código de las decisiones de estructura, contenido, diseño y revisión realizadas durante el proyecto. No atribuye al autor la escritura manual de todo el código.
 
-## Herramientas y plataforma
+## Tecnologías y herramientas verificadas
 
-- **Claude:** asistencia para generar y modificar el código a partir de instrucciones.
-- **Hostinger:** alojamiento del sitio y gestión de la publicación del dominio.
-- **Meridian Agencia Creativa:** sitio publicado en [meridianagenciacreativa.com](https://meridianagenciacreativa.com/).
+El análisis se realizó sobre el ZIP exportado para Hostinger, que contiene un archivo `index.html` y una carpeta de recursos gráficos y multimedia.
 
-Los lenguajes, librerías o frameworks específicos no se enumeran todavía: deben verificarse sobre los archivos fuente del proyecto antes de incorporarlos a la ficha técnica.
+- **HTML:** estructura de la página en un archivo `index.html`.
+- **CSS:** estilos integrados en dos bloques dentro del documento HTML.
+- **JavaScript:** comportamiento e interacciones implementados en un bloque de script integrado.
+- **Google Fonts:** carga externa de las familias **Montserrat** y **Space Mono**.
+- **APIs del navegador:** uso de eventos del DOM y de `navigator.clipboard.writeText()` para copiar la dirección de correo.
+- **Enlaces de WhatsApp:** JavaScript completa los enlaces con mensajes precargados mediante `encodeURIComponent()`.
+- **Hostinger:** alojamiento y publicación del sitio.
+- **Claude:** asistencia para generar y ajustar el código a partir de instrucciones.
+
+### Frameworks y dependencias
+
+En el paquete analizado no se encontraron:
+
+- `package.json` ni archivos de bloqueo de dependencias.
+- Scripts JavaScript externos.
+- Referencias identificables a frameworks frontend como React, Vue o Angular.
+- Referencias identificables a bibliotecas externas como Bootstrap, Tailwind, jQuery, GSAP o Swiper.
+
+Por lo tanto, la descripción técnica más precisa para esta exportación es **HTML, CSS y JavaScript nativos, con tipografías cargadas desde Google Fonts**. No se asignan versiones de lenguajes, frameworks o bibliotecas que el paquete no declara.
 
 ## Resultado
 
@@ -76,8 +92,10 @@ Una landing page publicada que centraliza la presentación comercial de Meridian
 
 - [Visitar la landing page de Meridian Agencia Creativa](https://meridianagenciacreativa.com/)
 
-Para complementar el caso se podrán agregar capturas de las secciones principales y, si están disponibles, archivos fuente o fragmentos de implementación que permitan identificar con precisión el stack utilizado.
+El análisis técnico se realizó sobre el paquete ZIP exportado para Hostinger y se contrastó con la página publicada. El ZIP se utilizó únicamente para inspección y no forma parte del portfolio público.
 
 ## Alcance y aclaraciones
 
 Este caso documenta la definición de requerimientos y contenidos, la dirección del diseño mediante indicaciones e iteraciones con Claude, el trabajo de coherencia visual con Marketing y la publicación del sitio en Hostinger. La generación del código se realizó con asistencia de IA, por lo que no se presenta como programación manual íntegra.
+
+Las funcionalidades específicas se describen según el código fuente exportado que fue revisado. Si la página publicada incorpora cambios posteriores que no estén presentes en ese paquete, deberán validarse sobre la versión actual antes de ampliar esta documentación.
