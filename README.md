@@ -21,7 +21,9 @@ Definición de la estructura y el contenido, dirección del diseño con asistenc
 - **Objetivo:** presentar servicios y planes, clientes y testimonios, metodología de trabajo y equipo, además de facilitar el contacto.
 - **Tecnologías verificadas:** HTML, CSS y JavaScript nativos; Google Fonts (Montserrat y Space Mono).
 - **Funcionalidades comprobadas en el código:** enlaces de WhatsApp con mensaje precargado, copia de la dirección de correo al portapapeles y enlaces a redes sociales.
+- **Evidencias:** cuatro capturas de la portada, propuesta, metodología y equipo.
 - [Ver documentación completa del proyecto](docs/02-landing-page-meridian.md)
+- [Ver evidencias visuales](evidencias/meridian/)
 - [Visitar la landing publicada](https://meridianagenciacreativa.com/)
 
 ## Criterios de publicación
@@ -32,4 +34,4 @@ El contenido distingue las tareas realizadas de las herramientas utilizadas y ev
 
 ## Estado
 
-Portfolio en construcción. Los casos de Casa Triulzi y Meridian cuentan con documentación y evidencias iniciales. Se incorporarán nuevos proyectos a medida que estén documentados y revisados.
+Portfolio en construcción. Los casos de Casa Triulzi y Meridian cuentan con documentación y evidencias visuales. Se incorporarán nuevos proyectos a medida que estén documentados y revisados.
