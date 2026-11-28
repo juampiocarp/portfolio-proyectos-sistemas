@@ -92,6 +92,28 @@ Una landing page publicada que centraliza la presentación comercial de Meridian
 
 - [Visitar la landing page de Meridian Agencia Creativa](https://meridianagenciacreativa.com/)
 
+## Evidencias visuales
+
+Las siguientes capturas se obtuvieron directamente de la landing publicada y muestran cuatro secciones representativas del sitio:
+
+### Portada y propuesta de valor
+
+![Portada de Meridian](../evidencias/meridian/01-portada-meridian.png)
+
+### Los tres pilares de la propuesta
+
+![Tres pilares de Meridian](../evidencias/meridian/02-tres-pilares-meridian.png)
+
+### Metodología de trabajo por etapas
+
+![Metodología de trabajo de Meridian](../evidencias/meridian/03-metodologia-etapas-meridian.png)
+
+### Equipo y áreas
+
+![Equipo de Meridian](../evidencias/meridian/04-equipo-meridian.png)
+
+[Ver carpeta con las cuatro capturas](../evidencias/meridian/)
+
 El análisis técnico se realizó sobre el paquete ZIP exportado para Hostinger y se contrastó con la página publicada. El ZIP se utilizó únicamente para inspección y no forma parte del portfolio público.
 
 ## Alcance y aclaraciones
