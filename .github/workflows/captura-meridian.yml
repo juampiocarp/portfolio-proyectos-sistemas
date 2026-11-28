@@ -32,7 +32,7 @@ jobs:
       - name: Capture selected sections
         run: |
           mkdir -p evidencias/meridian
-          cat > /tmp/capture.cjs <<'NODE'
+          cat > capture.cjs <<'NODE'
           const { chromium } = require('playwright');
 
           (async () => {
@@ -103,7 +103,7 @@ jobs:
             process.exit(1);
           });
           NODE
-          node /tmp/capture.cjs
+          node capture.cjs
 
           cat > evidencias/meridian/README.md <<'EOF'
           # Evidencias visuales — Meridian Agencia Creativa
@@ -122,6 +122,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          rm -f capture.cjs package.json package-lock.json
           git add evidencias/meridian
           git rm .github/workflows/captura-meridian.yml
           git commit -m "Agregar evidencias visuales de Meridian"
